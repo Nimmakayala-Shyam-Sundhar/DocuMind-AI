@@ -1,0 +1,28 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# API keys and environment variables
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Uploaded PDF documents
+data/
+
+# Generated vector database
+vector_store/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
